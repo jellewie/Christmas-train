@@ -1,7 +1,6 @@
 # Chrismas train
 This is the source code for a chrismas train i modified to run on WS2812B LEDs.
-
-It's written in Arduino so should be easy to get into. If you run into issues you can create a github ticket and I can see if I can fix it /include the required information.
+<img align="right" src="Images/image.png" alt="Image of model used">
 
 1. optain an WS2812B led strip
 2. Remove the old leds, and weave the leds thought the unit. in 'Arduini.ino/loop' you can see the format i used.
